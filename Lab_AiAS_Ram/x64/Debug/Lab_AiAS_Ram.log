@@ -1,0 +1,6 @@
+﻿  algorithm_dsu.cpp
+  time_analyzer.cpp
+D:\My repositories\Lab_AiAS_Ram\Lab_AiAS_Ram\algorithm_dsu.cpp(23,81): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+D:\My repositories\Lab_AiAS_Ram\Lab_AiAS_Ram\algorithm_dsu.cpp(53,81): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  Создание кода...
+  Lab_AiAS_Ram.vcxproj -> D:\My repositories\Lab_AiAS_Ram\x64\Debug\Lab_AiAS_Ram.exe
